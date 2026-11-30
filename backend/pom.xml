@@ -20,7 +20,7 @@
     <java.version>25</java.version>
     <spotless.version>3.11.0</spotless.version>
     <archunit.version>1.5.1</archunit.version>
-    <pdfbox.version>3.0.5</pdfbox.version>
+    <pdfbox.version>3.0.8</pdfbox.version>
   </properties>
 
   <dependencies>
